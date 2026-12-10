@@ -135,6 +135,16 @@ body.chaos {
   gap: 1rem;
 }
 
+.roux-header nav a,
+.roux-footer a,
+.roux-prose a,
+.roux-callout a,
+.roux-email {
+  text-decoration: underline;
+  text-decoration-color: var(--roux-caramel);
+  text-underline-offset: 0.18em;
+}
+
 .roux-header nav a:hover,
 .roux-footer a:hover,
 .roux-prose a:hover,
@@ -226,18 +236,25 @@ body.chaos {
 }
 
 .roux-download a {
-  background: var(--roux-onyx);
+  align-items: center;
+  background: var(--roux-pumpkin);
   border-radius: 999px;
   color: white;
+  display: inline-flex;
   flex: none;
   font-size: 0.95rem;
   font-weight: 750;
+  gap: 0.5rem;
   padding: 0.9rem 1.2rem;
   text-align: center;
 }
 
+.roux-download:has(+ .roux-coming-soon) {
+  margin-bottom: 0.75rem;
+}
+
 .roux-download a:hover {
-  background: var(--roux-pumpkin);
+  background: var(--roux-caramel);
 }
 
 .roux-feature-grid section,
@@ -323,9 +340,6 @@ body.chaos {
 
 .roux-prose a {
   color: var(--roux-onyx);
-  text-decoration: underline;
-  text-decoration-color: var(--roux-caramel);
-  text-underline-offset: 0.18em;
 }
 
 .roux-footer {
