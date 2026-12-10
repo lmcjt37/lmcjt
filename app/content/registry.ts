@@ -32,6 +32,8 @@ import slopGrenade from "./shelf/slop-grenade.mdx";
 import { detail as slopGrenadeDetail } from "./shelf/slop-grenade.mdx";
 import techExtinctions from "./shelf/tech-extinctions.mdx";
 import { detail as techExtinctionsDetail } from "./shelf/tech-extinctions.mdx";
+import techRejectsPilotEpisode from "./shelf/tech-rejects-pilot-episode.mdx";
+import { detail as techRejectsPilotEpisodeDetail } from "./shelf/tech-rejects-pilot-episode.mdx";
 import linkLowdown from "./shelf/link-lowdown.mdx";
 import { detail as linkLowdownDetail } from "./shelf/link-lowdown.mdx";
 import projectHailMary from "./shelf/project-hail-mary.mdx";
@@ -128,6 +130,10 @@ export const shelfContent: Record<string, WritingContentModule> = {
   "tech-extinctions": {
     default: techExtinctions,
     detail: techExtinctionsDetail,
+  },
+  "tech-rejects-pilot-episode": {
+    default: techRejectsPilotEpisode,
+    detail: techRejectsPilotEpisodeDetail,
   },
   "the-martian": {
     default: theMartian,

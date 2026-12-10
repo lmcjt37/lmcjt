@@ -234,6 +234,19 @@ export const articles = [
 export const shelf = [
   {
     section: "shelf",
+    slug: "tech-rejects-pilot-episode",
+    title: "Pilot Episode",
+    description:
+      "The pilot episode from Tech Rejects, a YouTube channel exploring technology through a more critical lens.",
+    date: "2026-12-10",
+    route: "/shelf/tech-rejects-pilot-episode/",
+    listed: true,
+    featured: true,
+    type: "Link",
+    externalUrl: "https://youtu.be/R763D6Z2B-8?si=eF5OfSHy2lZZneht",
+  },
+  {
+    section: "shelf",
     slug: "tech-extinctions",
     title: "I Have Survived 4 Tech Extinctions Since 2002. And AI Is Number 4",
     description:
